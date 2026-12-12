@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:12:40+09:00",
+  "updated_at": "2026-12-12T21:53:08+09:00",
   "done_race_ids": [
     "202601010101",
     "202601010102",
@@ -1009,6 +1009,18 @@
     "202606050210",
     "202606050211",
     "202606050212",
+    "202606050301",
+    "202606050302",
+    "202606050303",
+    "202606050304",
+    "202606050305",
+    "202606050306",
+    "202606050307",
+    "202606050308",
+    "202606050309",
+    "202606050310",
+    "202606050311",
+    "202606050312",
     "202607020101",
     "202607020102",
     "202607020103",
@@ -1177,6 +1189,18 @@
     "202607040210",
     "202607040211",
     "202607040212",
+    "202607040301",
+    "202607040302",
+    "202607040303",
+    "202607040304",
+    "202607040305",
+    "202607040306",
+    "202607040307",
+    "202607040308",
+    "202607040309",
+    "202607040310",
+    "202607040311",
+    "202607040312",
     "202608040101",
     "202608040102",
     "202608040103",
@@ -1549,6 +1573,18 @@
     "202609050210",
     "202609050211",
     "202609050212",
+    "202609050301",
+    "202609050302",
+    "202609050303",
+    "202609050304",
+    "202609050305",
+    "202609050306",
+    "202609050307",
+    "202609050308",
+    "202609050309",
+    "202609050310",
+    "202609050311",
+    "202609050312",
     "202610020101",
     "202610020102",
     "202610020103",
@@ -1646,26 +1682,26 @@
     "202610020811",
     "202610020812"
   ],
-  "n_races": 1644,
+  "n_races": 1680,
   "buckets": {
     "◎(本命)": {
       "新馬・未勝利": {
-        "b": 757,
-        "t3": 391,
-        "fb": 753,
-        "fpay": 58940.0
+        "b": 772,
+        "t3": 397,
+        "fb": 768,
+        "fpay": 59620.0
       },
       "条件戦(1-3勝)": {
-        "b": 397,
-        "t3": 186,
-        "fb": 396,
-        "fpay": 32650.0
+        "b": 409,
+        "t3": 195,
+        "fb": 408,
+        "fpay": 34190.0
       },
       "OP・重賞": {
-        "b": 438,
-        "t3": 196,
-        "fb": 434,
-        "fpay": 35650.0
+        "b": 447,
+        "t3": 198,
+        "fb": 443,
+        "fpay": 35970.0
       },
       "クラス不明": {
         "b": 0,
@@ -1674,30 +1710,30 @@
         "fpay": 0.0
       },
       "全体": {
-        "b": 1592,
-        "t3": 773,
-        "fb": 1583,
-        "fpay": 127240.0
+        "b": 1628,
+        "t3": 790,
+        "fb": 1619,
+        "fpay": 129780.0
       }
     },
     "○(対抗)": {
       "新馬・未勝利": {
-        "b": 756,
-        "t3": 324,
-        "fb": 753,
-        "fpay": 58800.0
+        "b": 771,
+        "t3": 328,
+        "fb": 768,
+        "fpay": 59390.0
       },
       "条件戦(1-3勝)": {
-        "b": 394,
-        "t3": 145,
-        "fb": 391,
-        "fpay": 30160.0
+        "b": 406,
+        "t3": 149,
+        "fb": 403,
+        "fpay": 30770.0
       },
       "OP・重賞": {
-        "b": 435,
-        "t3": 159,
-        "fb": 432,
-        "fpay": 35720.0
+        "b": 444,
+        "t3": 162,
+        "fb": 441,
+        "fpay": 36830.0
       },
       "クラス不明": {
         "b": 0,
@@ -1706,29 +1742,29 @@
         "fpay": 0.0
       },
       "全体": {
-        "b": 1585,
-        "t3": 628,
-        "fb": 1576,
-        "fpay": 124680.0
+        "b": 1621,
+        "t3": 639,
+        "fb": 1612,
+        "fpay": 126990.0
       }
     },
     "▲(単穴)": {
       "新馬・未勝利": {
-        "b": 751,
-        "t3": 245,
-        "fb": 750,
-        "fpay": 61760.0
+        "b": 766,
+        "t3": 249,
+        "fb": 765,
+        "fpay": 64180.0
       },
       "条件戦(1-3勝)": {
-        "b": 401,
-        "t3": 143,
-        "fb": 400,
-        "fpay": 32820.0
+        "b": 413,
+        "t3": 147,
+        "fb": 412,
+        "fpay": 34700.0
       },
       "OP・重賞": {
-        "b": 432,
+        "b": 441,
         "t3": 134,
-        "fb": 431,
+        "fb": 440,
         "fpay": 34010.0
       },
       "クラス不明": {
@@ -1738,30 +1774,30 @@
         "fpay": 0.0
       },
       "全体": {
-        "b": 1584,
-        "t3": 522,
-        "fb": 1581,
-        "fpay": 128590.0
+        "b": 1620,
+        "t3": 530,
+        "fb": 1617,
+        "fpay": 132890.0
       }
     },
     "△(連下)": {
       "新馬・未勝利": {
-        "b": 751,
-        "t3": 246,
-        "fb": 750,
-        "fpay": 56480.0
+        "b": 766,
+        "t3": 250,
+        "fb": 765,
+        "fpay": 57240.0
       },
       "条件戦(1-3勝)": {
-        "b": 399,
-        "t3": 110,
-        "fb": 398,
-        "fpay": 27470.0
+        "b": 411,
+        "t3": 116,
+        "fb": 410,
+        "fpay": 29340.0
       },
       "OP・重賞": {
-        "b": 439,
-        "t3": 131,
-        "fb": 436,
-        "fpay": 30240.0
+        "b": 448,
+        "t3": 133,
+        "fb": 445,
+        "fpay": 30790.0
       },
       "クラス不明": {
         "b": 0,
@@ -1770,30 +1806,30 @@
         "fpay": 0.0
       },
       "全体": {
-        "b": 1589,
-        "t3": 487,
-        "fb": 1584,
-        "fpay": 114190.0
+        "b": 1625,
+        "t3": 499,
+        "fb": 1620,
+        "fpay": 117370.0
       }
     },
     "印全体(◎○▲△)": {
       "新馬・未勝利": {
-        "b": 3015,
-        "t3": 1206,
-        "fb": 3006,
-        "fpay": 235980.0
+        "b": 3075,
+        "t3": 1224,
+        "fb": 3066,
+        "fpay": 240430.0
       },
       "条件戦(1-3勝)": {
-        "b": 1591,
-        "t3": 584,
-        "fb": 1585,
-        "fpay": 123100.0
+        "b": 1639,
+        "t3": 607,
+        "fb": 1633,
+        "fpay": 129000.0
       },
       "OP・重賞": {
-        "b": 1744,
-        "t3": 620,
-        "fb": 1733,
-        "fpay": 135620.0
+        "b": 1780,
+        "t3": 627,
+        "fb": 1769,
+        "fpay": 137600.0
       },
       "クラス不明": {
         "b": 0,
@@ -1802,24 +1838,24 @@
         "fpay": 0.0
       },
       "全体": {
-        "b": 6350,
-        "t3": 2410,
-        "fb": 6324,
-        "fpay": 494700.0
+        "b": 6494,
+        "t3": 2458,
+        "fb": 6468,
+        "fpay": 507030.0
       }
     },
     "隠れ複勝候補": {
       "新馬・未勝利": {
-        "b": 416,
+        "b": 418,
         "t3": 107,
-        "fb": 416,
+        "fb": 418,
         "fpay": 32340.0
       },
       "条件戦(1-3勝)": {
-        "b": 594,
-        "t3": 145,
-        "fb": 593,
-        "fpay": 46610.0
+        "b": 610,
+        "t3": 151,
+        "fb": 609,
+        "fpay": 48940.0
       },
       "OP・重賞": {
         "b": 0,
@@ -1834,10 +1870,10 @@
         "fpay": 0.0
       },
       "全体": {
-        "b": 1010,
-        "t3": 252,
-        "fb": 1009,
-        "fpay": 78950.0
+        "b": 1028,
+        "t3": 258,
+        "fb": 1027,
+        "fpay": 81280.0
       }
     }
   },
@@ -45221,6 +45257,927 @@
           "pop": 1,
           "odds_win": 4.2,
           "fuku": null
+        }
+      ]
+    },
+    "202606050301": {
+      "race_id": "202606050301",
+      "date": "2026-12-12",
+      "track": "中山",
+      "race_no": 1,
+      "race_name": "2歳未勝利",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 2,
+          "name": "ワレモコウ",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 7,
+          "hit": false,
+          "pop": 1,
+          "odds_win": 1.3,
+          "fuku": null
+        }
+      ]
+    },
+    "202606050302": {
+      "race_id": "202606050302",
+      "date": "2026-12-12",
+      "track": "中山",
+      "race_no": 2,
+      "race_name": "2歳未勝利",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 16,
+          "name": "ソラニワラエバ",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 4,
+          "hit": false,
+          "pop": 1,
+          "odds_win": 3.3,
+          "fuku": null
+        }
+      ]
+    },
+    "202606050303": {
+      "race_id": "202606050303",
+      "date": "2026-12-12",
+      "track": "中山",
+      "race_no": 3,
+      "race_name": "2歳未勝利",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 12,
+          "name": "シネファイル",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 4,
+          "hit": false,
+          "pop": 2,
+          "odds_win": 4.0,
+          "fuku": null
+        }
+      ]
+    },
+    "202606050304": {
+      "race_id": "202606050304",
+      "date": "2026-12-12",
+      "track": "中山",
+      "race_no": 4,
+      "race_name": "2歳未勝利",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 2,
+          "name": "レイコック",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 1,
+          "hit": true,
+          "pop": 1,
+          "odds_win": 2.1,
+          "fuku": 130
+        }
+      ]
+    },
+    "202606050305": {
+      "race_id": "202606050305",
+      "date": "2026-12-12",
+      "track": "中山",
+      "race_no": 5,
+      "race_name": "2歳新馬",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 12,
+          "name": "イシュバランケ",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 11,
+          "hit": false,
+          "pop": 3,
+          "odds_win": 5.2,
+          "fuku": null
+        }
+      ]
+    },
+    "202606050306": {
+      "race_id": "202606050306",
+      "date": "2026-12-12",
+      "track": "中山",
+      "race_no": 6,
+      "race_name": "2歳新馬",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 4,
+          "name": "ケイツーグルデン",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 3,
+          "hit": true,
+          "pop": 1,
+          "odds_win": 2.4,
+          "fuku": 110
+        }
+      ]
+    },
+    "202606050307": {
+      "race_id": "202606050307",
+      "date": "2026-12-12",
+      "track": "中山",
+      "race_no": 7,
+      "race_name": "3歳以上1勝クラス",
+      "race_class": 2,
+      "picks": [
+        {
+          "umaban": 14,
+          "name": "アイファーファイト",
+          "mark": "△",
+          "hidden": true,
+          "finish": 12,
+          "hit": false,
+          "pop": 8,
+          "odds_win": 54.8,
+          "fuku": null
+        },
+        {
+          "umaban": 15,
+          "name": "マックスキュー",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 2,
+          "hit": true,
+          "pop": 2,
+          "odds_win": 2.5,
+          "fuku": 120
+        }
+      ]
+    },
+    "202606050308": {
+      "race_id": "202606050308",
+      "date": "2026-12-12",
+      "track": "中山",
+      "race_no": 8,
+      "race_name": "3歳以上2勝クラス",
+      "race_class": 3,
+      "picks": [
+        {
+          "umaban": 9,
+          "name": "ローズマイスター",
+          "mark": "○",
+          "hidden": true,
+          "finish": 5,
+          "hit": false,
+          "pop": 4,
+          "odds_win": 6.6,
+          "fuku": null
+        },
+        {
+          "umaban": 7,
+          "name": "ファルコンミノル",
+          "mark": "◎",
+          "hidden": true,
+          "finish": 11,
+          "hit": false,
+          "pop": 5,
+          "odds_win": 10.2,
+          "fuku": null
+        }
+      ]
+    },
+    "202606050309": {
+      "race_id": "202606050309",
+      "date": "2026-12-12",
+      "track": "中山",
+      "race_no": 9,
+      "race_name": "黒松賞",
+      "race_class": 8,
+      "picks": [
+        {
+          "umaban": 7,
+          "name": "タクティシアン",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 9,
+          "hit": false,
+          "pop": 3,
+          "odds_win": 6.4,
+          "fuku": null
+        }
+      ]
+    },
+    "202606050310": {
+      "race_id": "202606050310",
+      "date": "2026-12-12",
+      "track": "中山",
+      "race_no": 10,
+      "race_name": "アクアラインS",
+      "race_class": 8,
+      "picks": [
+        {
+          "umaban": 14,
+          "name": "アシャカトベ",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 12,
+          "hit": false,
+          "pop": 1,
+          "odds_win": 3.1,
+          "fuku": null
+        }
+      ]
+    },
+    "202606050311": {
+      "race_id": "202606050311",
+      "date": "2026-12-12",
+      "track": "中山",
+      "race_no": 11,
+      "race_name": "常総S",
+      "race_class": 8,
+      "picks": [
+        {
+          "umaban": 9,
+          "name": "カナルサンマルタン",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 1,
+          "hit": true,
+          "pop": 1,
+          "odds_win": 1.9,
+          "fuku": 120
+        }
+      ]
+    },
+    "202606050312": {
+      "race_id": "202606050312",
+      "date": "2026-12-12",
+      "track": "中山",
+      "race_no": 12,
+      "race_name": "3歳以上2勝クラス",
+      "race_class": 3,
+      "picks": [
+        {
+          "umaban": 5,
+          "name": "ジャンシ",
+          "mark": "▲",
+          "hidden": true,
+          "finish": 3,
+          "hit": true,
+          "pop": 11,
+          "odds_win": 104.7,
+          "fuku": 1250
+        },
+        {
+          "umaban": 10,
+          "name": "タカスタカスタカス",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 2,
+          "hit": true,
+          "pop": 1,
+          "odds_win": 1.7,
+          "fuku": 120
+        }
+      ]
+    },
+    "202607040301": {
+      "race_id": "202607040301",
+      "date": "2026-12-12",
+      "track": "中京",
+      "race_no": 1,
+      "race_name": "2歳未勝利",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 4,
+          "name": "テーオータイタン",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 2,
+          "hit": true,
+          "pop": 1,
+          "odds_win": 1.5,
+          "fuku": 110
+        }
+      ]
+    },
+    "202607040302": {
+      "race_id": "202607040302",
+      "date": "2026-12-12",
+      "track": "中京",
+      "race_no": 2,
+      "race_name": "3歳以上1勝クラス",
+      "race_class": 2,
+      "picks": [
+        {
+          "umaban": 5,
+          "name": "ミエスタ",
+          "mark": "◎",
+          "hidden": true,
+          "finish": 3,
+          "hit": true,
+          "pop": 4,
+          "odds_win": 5.9,
+          "fuku": 170
+        },
+        {
+          "umaban": 6,
+          "name": "カフェノワール",
+          "mark": "○",
+          "hidden": true,
+          "finish": 8,
+          "hit": false,
+          "pop": 5,
+          "odds_win": 9.3,
+          "fuku": null
+        }
+      ]
+    },
+    "202607040303": {
+      "race_id": "202607040303",
+      "date": "2026-12-12",
+      "track": "中京",
+      "race_no": 3,
+      "race_name": "3歳以上1勝クラス",
+      "race_class": 2,
+      "picks": [
+        {
+          "umaban": 7,
+          "name": "ポンピエ",
+          "mark": "▲",
+          "hidden": true,
+          "finish": 5,
+          "hit": false,
+          "pop": 7,
+          "odds_win": 14.2,
+          "fuku": null
+        },
+        {
+          "umaban": 3,
+          "name": "メイショウソウテン",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 2,
+          "hit": true,
+          "pop": 3,
+          "odds_win": 8.4,
+          "fuku": 230
+        }
+      ]
+    },
+    "202607040304": {
+      "race_id": "202607040304",
+      "date": "2026-12-12",
+      "track": "中京",
+      "race_no": 4,
+      "race_name": "2歳未勝利",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 16,
+          "name": "スターリーグロウ",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 6,
+          "hit": false,
+          "pop": 2,
+          "odds_win": 3.6,
+          "fuku": null
+        }
+      ]
+    },
+    "202607040305": {
+      "race_id": "202607040305",
+      "date": "2026-12-12",
+      "track": "中京",
+      "race_no": 5,
+      "race_name": "2歳新馬",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 3,
+          "name": "ジャスティンモナコ",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 1,
+          "hit": true,
+          "pop": 1,
+          "odds_win": 2.0,
+          "fuku": 110
+        }
+      ]
+    },
+    "202607040306": {
+      "race_id": "202607040306",
+      "date": "2026-12-12",
+      "track": "中京",
+      "race_no": 6,
+      "race_name": "3歳以上1勝クラス",
+      "race_class": 2,
+      "picks": [
+        {
+          "umaban": 8,
+          "name": "ガールズデイアウト",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 3,
+          "hit": true,
+          "pop": 1,
+          "odds_win": 2.5,
+          "fuku": 130
+        }
+      ]
+    },
+    "202607040307": {
+      "race_id": "202607040307",
+      "date": "2026-12-12",
+      "track": "中京",
+      "race_no": 7,
+      "race_name": "3歳以上1勝クラス",
+      "race_class": 2,
+      "picks": [
+        {
+          "umaban": 9,
+          "name": "バレンタインビスタ",
+          "mark": "○",
+          "hidden": true,
+          "finish": 5,
+          "hit": false,
+          "pop": 5,
+          "odds_win": 11.7,
+          "fuku": null
+        },
+        {
+          "umaban": 14,
+          "name": "ケイアイクウガ",
+          "mark": "▲",
+          "hidden": true,
+          "finish": 12,
+          "hit": false,
+          "pop": 4,
+          "odds_win": 10.5,
+          "fuku": null
+        },
+        {
+          "umaban": 6,
+          "name": "マイケルバローズ",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 1,
+          "hit": true,
+          "pop": 2,
+          "odds_win": 6.6,
+          "fuku": 260
+        }
+      ]
+    },
+    "202607040308": {
+      "race_id": "202607040308",
+      "date": "2026-12-12",
+      "track": "中京",
+      "race_no": 8,
+      "race_name": "つわぶき賞",
+      "race_class": 8,
+      "picks": [
+        {
+          "umaban": 3,
+          "name": "ルージュセレーノ",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 6,
+          "hit": false,
+          "pop": 1,
+          "odds_win": 1.5,
+          "fuku": null
+        }
+      ]
+    },
+    "202607040309": {
+      "race_id": "202607040309",
+      "date": "2026-12-12",
+      "track": "中京",
+      "race_no": 9,
+      "race_name": "3歳以上1勝クラス",
+      "race_class": 2,
+      "picks": [
+        {
+          "umaban": 4,
+          "name": "ラテライト",
+          "mark": "◎",
+          "hidden": true,
+          "finish": 3,
+          "hit": true,
+          "pop": 6,
+          "odds_win": 9.5,
+          "fuku": 210
+        },
+        {
+          "umaban": 11,
+          "name": "トーアケルキラ",
+          "mark": "▲",
+          "hidden": true,
+          "finish": 5,
+          "hit": false,
+          "pop": 9,
+          "odds_win": 48.2,
+          "fuku": null
+        }
+      ]
+    },
+    "202607040310": {
+      "race_id": "202607040310",
+      "date": "2026-12-12",
+      "track": "中京",
+      "race_no": 10,
+      "race_name": "一宮特別",
+      "race_class": 8,
+      "picks": [
+        {
+          "umaban": 7,
+          "name": "セナスタイル",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 5,
+          "hit": false,
+          "pop": 3,
+          "odds_win": 5.6,
+          "fuku": null
+        }
+      ]
+    },
+    "202607040311": {
+      "race_id": "202607040311",
+      "date": "2026-12-12",
+      "track": "中京",
+      "race_no": 11,
+      "race_name": "中日新聞杯",
+      "race_class": 8,
+      "picks": [
+        {
+          "umaban": 12,
+          "name": "ライヒスアドラー",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 1,
+          "hit": true,
+          "pop": 2,
+          "odds_win": 4.2,
+          "fuku": 200
+        }
+      ]
+    },
+    "202607040312": {
+      "race_id": "202607040312",
+      "date": "2026-12-12",
+      "track": "中京",
+      "race_no": 12,
+      "race_name": "3歳以上1勝クラス",
+      "race_class": 2,
+      "picks": [
+        {
+          "umaban": 14,
+          "name": "ワイドグンサ",
+          "mark": "▲",
+          "hidden": true,
+          "finish": 1,
+          "hit": true,
+          "pop": 4,
+          "odds_win": 6.7,
+          "fuku": 230
+        },
+        {
+          "umaban": 15,
+          "name": "レイズテンペスト",
+          "mark": "○",
+          "hidden": true,
+          "finish": 8,
+          "hit": false,
+          "pop": 5,
+          "odds_win": 7.2,
+          "fuku": null
+        },
+        {
+          "umaban": 12,
+          "name": "ラヴネヴァーダイズ",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 4,
+          "hit": false,
+          "pop": 3,
+          "odds_win": 5.5,
+          "fuku": null
+        }
+      ]
+    },
+    "202609050301": {
+      "race_id": "202609050301",
+      "date": "2026-12-12",
+      "track": "阪神",
+      "race_no": 1,
+      "race_name": "2歳未勝利",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 9,
+          "name": "クオーレサンライズ",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 4,
+          "hit": false,
+          "pop": 2,
+          "odds_win": 3.2,
+          "fuku": null
+        }
+      ]
+    },
+    "202609050302": {
+      "race_id": "202609050302",
+      "date": "2026-12-12",
+      "track": "阪神",
+      "race_no": 2,
+      "race_name": "2歳未勝利",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 10,
+          "name": "インティサール",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 3,
+          "hit": true,
+          "pop": 1,
+          "odds_win": 2.6,
+          "fuku": 110
+        }
+      ]
+    },
+    "202609050303": {
+      "race_id": "202609050303",
+      "date": "2026-12-12",
+      "track": "阪神",
+      "race_no": 3,
+      "race_name": "2歳未勝利",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 11,
+          "name": "マコトブリッツ",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 4,
+          "hit": false,
+          "pop": 2,
+          "odds_win": 2.5,
+          "fuku": null
+        }
+      ]
+    },
+    "202609050304": {
+      "race_id": "202609050304",
+      "date": "2026-12-12",
+      "track": "阪神",
+      "race_no": 4,
+      "race_name": "3歳以上障害未勝利",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 6,
+          "name": "キュールエフウジン",
+          "mark": "○",
+          "hidden": true,
+          "finish": 9,
+          "hit": false,
+          "pop": 9,
+          "odds_win": 64.0,
+          "fuku": null
+        },
+        {
+          "umaban": 3,
+          "name": "エオアリイ",
+          "mark": "▲",
+          "hidden": true,
+          "finish": 10,
+          "hit": false,
+          "pop": 7,
+          "odds_win": 26.0,
+          "fuku": null
+        },
+        {
+          "umaban": 8,
+          "name": "スズカダブル",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 8,
+          "hit": false,
+          "pop": 2,
+          "odds_win": 2.9,
+          "fuku": null
+        }
+      ]
+    },
+    "202609050305": {
+      "race_id": "202609050305",
+      "date": "2026-12-12",
+      "track": "阪神",
+      "race_no": 5,
+      "race_name": "2歳新馬",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 4,
+          "name": "ドラゴングレイス",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 9,
+          "hit": false,
+          "pop": 1,
+          "odds_win": 2.8,
+          "fuku": null
+        }
+      ]
+    },
+    "202609050306": {
+      "race_id": "202609050306",
+      "date": "2026-12-12",
+      "track": "阪神",
+      "race_no": 6,
+      "race_name": "2歳新馬",
+      "race_class": 1,
+      "picks": [
+        {
+          "umaban": 3,
+          "name": "ジーティーイーリス",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 2,
+          "hit": true,
+          "pop": 1,
+          "odds_win": 1.6,
+          "fuku": 110
+        }
+      ]
+    },
+    "202609050307": {
+      "race_id": "202609050307",
+      "date": "2026-12-12",
+      "track": "阪神",
+      "race_no": 7,
+      "race_name": "3歳以上1勝クラス",
+      "race_class": 2,
+      "picks": [
+        {
+          "umaban": 13,
+          "name": "メイショウアカリ",
+          "mark": "▲",
+          "hidden": true,
+          "finish": 7,
+          "hit": false,
+          "pop": 11,
+          "odds_win": 55.2,
+          "fuku": null
+        },
+        {
+          "umaban": 12,
+          "name": "ショコラプリン",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 1,
+          "hit": true,
+          "pop": 1,
+          "odds_win": 3.2,
+          "fuku": 170
+        }
+      ]
+    },
+    "202609050308": {
+      "race_id": "202609050308",
+      "date": "2026-12-12",
+      "track": "阪神",
+      "race_no": 8,
+      "race_name": "3歳以上1勝クラス",
+      "race_class": 2,
+      "picks": [
+        {
+          "umaban": 2,
+          "name": "アームズレジェンド",
+          "mark": "▲",
+          "hidden": true,
+          "finish": 2,
+          "hit": true,
+          "pop": 5,
+          "odds_win": 11.5,
+          "fuku": 260
+        },
+        {
+          "umaban": 4,
+          "name": "アーリントンロウ",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 8,
+          "hit": false,
+          "pop": 2,
+          "odds_win": 3.8,
+          "fuku": null
+        }
+      ]
+    },
+    "202609050309": {
+      "race_id": "202609050309",
+      "date": "2026-12-12",
+      "track": "阪神",
+      "race_no": 9,
+      "race_name": "エリカ賞",
+      "race_class": 8,
+      "picks": [
+        {
+          "umaban": 9,
+          "name": "マンナット",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 6,
+          "hit": false,
+          "pop": 5,
+          "odds_win": 6.0,
+          "fuku": null
+        }
+      ]
+    },
+    "202609050310": {
+      "race_id": "202609050310",
+      "date": "2026-12-12",
+      "track": "阪神",
+      "race_no": 10,
+      "race_name": "赤穂特別",
+      "race_class": 8,
+      "picks": [
+        {
+          "umaban": 3,
+          "name": "クロノスバレット",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 6,
+          "hit": false,
+          "pop": 1,
+          "odds_win": 2.6,
+          "fuku": null
+        }
+      ]
+    },
+    "202609050311": {
+      "race_id": "202609050311",
+      "date": "2026-12-12",
+      "track": "阪神",
+      "race_no": 11,
+      "race_name": "リゲルS",
+      "race_class": 8,
+      "picks": [
+        {
+          "umaban": 11,
+          "name": "アルテヴェローチェ",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 9,
+          "hit": false,
+          "pop": 8,
+          "odds_win": 23.4,
+          "fuku": null
+        }
+      ]
+    },
+    "202609050312": {
+      "race_id": "202609050312",
+      "date": "2026-12-12",
+      "track": "阪神",
+      "race_no": 12,
+      "race_name": "3歳以上2勝クラス",
+      "race_class": 3,
+      "picks": [
+        {
+          "umaban": 5,
+          "name": "ジェルブロア",
+          "mark": "○",
+          "hidden": true,
+          "finish": 3,
+          "hit": true,
+          "pop": 4,
+          "odds_win": 10.4,
+          "fuku": 210
+        },
+        {
+          "umaban": 7,
+          "name": "コニーアイランド",
+          "mark": "◎",
+          "hidden": false,
+          "finish": 1,
+          "hit": true,
+          "pop": 2,
+          "odds_win": 3.4,
+          "fuku": 130
         }
       ]
     }
