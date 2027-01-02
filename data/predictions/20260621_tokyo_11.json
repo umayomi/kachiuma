@@ -1,0 +1,155 @@
+{
+  "race_id": "20260621_tokyo_11",
+  "date": "2026-06-21",
+  "track": "東京",
+  "race_no": 11,
+  "race_name": "サンプルステークス",
+  "distance_m": 1600,
+  "surface": "芝",
+  "going": "良",
+  "race_class": null,
+  "post_time": null,
+  "updated_at": "2027-01-02T11:49:34+09:00",
+  "market_overround": 1.052,
+  "value_note": "妙味のある馬 1頭（EV≧1.0）。",
+  "hidden_picks": [],
+  "horses": [
+    {
+      "umaban": 3,
+      "name": "テンプレキング",
+      "jockey": "C.ルメール",
+      "odds_win": 2.8,
+      "q_win": 0.3396,
+      "p_win": 0.3734,
+      "ev_win": 1.046,
+      "edge": 0.0338,
+      "popularity": 1,
+      "mark": "◎",
+      "reasons": [
+        "予想勝率 37.3%・1番手評価",
+        "1番人気 / EV 1.046（理論上プラス＝妙味 +3.4pt）"
+      ]
+    },
+    {
+      "umaban": 7,
+      "name": "バリューボルト",
+      "jockey": "戸崎圭太",
+      "odds_win": 4.5,
+      "q_win": 0.2113,
+      "p_win": 0.2164,
+      "ev_win": 0.974,
+      "edge": 0.0051,
+      "popularity": 2,
+      "mark": "○",
+      "reasons": [
+        "予想勝率 21.6%・2番手評価",
+        "2番人気 / EV 0.974（控除率の壁で理論上マイナス）"
+      ]
+    },
+    {
+      "umaban": 1,
+      "name": "ハイポップ",
+      "jockey": "川田将雅",
+      "odds_win": 6.0,
+      "q_win": 0.1585,
+      "p_win": 0.1554,
+      "ev_win": 0.932,
+      "edge": -0.0031,
+      "popularity": 3,
+      "mark": "▲",
+      "reasons": [
+        "予想勝率 15.5%・3番手評価",
+        "3番人気 / EV 0.932（控除率の壁で理論上マイナス）"
+      ]
+    },
+    {
+      "umaban": 10,
+      "name": "ロングショット",
+      "jockey": "横山武史",
+      "odds_win": 8.5,
+      "q_win": 0.1119,
+      "p_win": 0.1042,
+      "ev_win": 0.886,
+      "edge": -0.0077,
+      "popularity": 4,
+      "mark": "△",
+      "reasons": [
+        "予想勝率 10.4%・4番手評価",
+        "4番人気 / EV 0.886（控除率の壁で理論上マイナス）"
+      ]
+    },
+    {
+      "umaban": 5,
+      "name": "ミドルレンジ",
+      "jockey": "横山典弘",
+      "odds_win": 11.0,
+      "q_win": 0.0864,
+      "p_win": 0.0774,
+      "ev_win": 0.851,
+      "edge": -0.009,
+      "popularity": 5,
+      "mark": "",
+      "reasons": [
+        "予想勝率 7.7%・5番手評価",
+        "5番人気 / EV 0.851（控除率の壁で理論上マイナス）"
+      ]
+    },
+    {
+      "umaban": 12,
+      "name": "ダークホース",
+      "jockey": "松山弘平",
+      "odds_win": 18.0,
+      "q_win": 0.0528,
+      "p_win": 0.0439,
+      "ev_win": 0.79,
+      "edge": -0.0089,
+      "popularity": 6,
+      "mark": "",
+      "reasons": [
+        "予想勝率 4.4%・6番手評価",
+        "6番人気 / EV 0.79（控除率の壁で理論上マイナス）"
+      ]
+    },
+    {
+      "umaban": 8,
+      "name": "アウトサイダー",
+      "jockey": "鮫島克駿",
+      "odds_win": 30.0,
+      "q_win": 0.0317,
+      "p_win": 0.0244,
+      "ev_win": 0.732,
+      "edge": -0.0073,
+      "popularity": 7,
+      "mark": "",
+      "reasons": [
+        "予想勝率 2.4%・7番手評価",
+        "7番人気 / EV 0.732（控除率の壁で理論上マイナス）"
+      ]
+    },
+    {
+      "umaban": 4,
+      "name": "ロングオッズ",
+      "jockey": "（見習）",
+      "odds_win": 120.0,
+      "q_win": 0.0079,
+      "p_win": 0.0049,
+      "ev_win": 0.588,
+      "edge": -0.003,
+      "popularity": 8,
+      "mark": "",
+      "reasons": [
+        "予想勝率 0.5%・8番手評価",
+        "8番人気 / EV 0.588（控除率の壁で理論上マイナス）"
+      ]
+    }
+  ],
+  "tickets": [
+    {
+      "type": "単勝",
+      "target": "3",
+      "ev": 1.046,
+      "stake_unit": 1,
+      "note": "1番手評価・妙味 +3.4pt"
+    }
+  ]
+}
